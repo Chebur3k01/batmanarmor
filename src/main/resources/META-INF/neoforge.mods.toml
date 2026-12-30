@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="darkarmor"
+version="1.0.0"
+displayName="Dark Armor"
+[[dependencies.darkarmor]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+[[dependencies.darkarmor]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
