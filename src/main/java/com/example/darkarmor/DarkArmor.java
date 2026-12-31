@@ -33,14 +33,14 @@ public class DarkArmor {
                     2.0F,
                     0.0F));
 
-    private static final List<DeferredItem<ArmorItem>> ARMOR = List.of(
+    static final List<DeferredItem<ArmorItem>> ARMOR = List.of(
             piece("dark_helmet", ArmorItem.Type.HELMET),
             piece("dark_chestplate", ArmorItem.Type.CHESTPLATE),
             piece("dark_leggings", ArmorItem.Type.LEGGINGS),
             piece("dark_boots", ArmorItem.Type.BOOTS));
 
     private static DeferredItem<ArmorItem> piece(String name, ArmorItem.Type type) {
-        return ITEMS.register(name, () -> new ArmorItem(DARK, type,
+        return ITEMS.register(name, () -> new DarkArmorItem(DARK, type,
                 new Item.Properties().durability(type.getDurability(33))));
     }
 
